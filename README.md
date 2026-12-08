@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="190" align="center" valign="middle">
-      <img src="coffee.png" alt="Arnold MCM Coffee" width="175">
+      <img src="coffee.jfif" alt="Arnold MCM Coffee" width="175">
       <br>
       <sub><code>SHIFT: 36 HRS</code></sub>
     </td>
@@ -24,7 +24,7 @@
       </p>
     </td>
     <td width="190" align="center" valign="middle">
-      <img src="meheihih.png" alt="Arnold Smiling" width="175">
+      <img src="meheihih.jfif" alt="Arnold Smiling" width="175">
       <br>
       <sub><code>FILE #1979-AF</code></sub>
     </td>
