@@ -16,11 +16,11 @@
       </ul>
       <p align="center">
         <b>Terminals:</b><br>
-        <a href="https://github.io">[ MAIN TERMINAL ]</a> •
-        <a href="https://youtube.com">[ YOUTUBE ]</a> •
-        <a href="https://roblox.com">[ ROBLOX ]</a> •
-        <a href="https://pinterest.com">[ PINTEREST ]</a><br>
-        <code>COMMS // DISCORD: npc_alt123_83352</code>
+        <a href="https://arnie64.straw.page">[ Strawpage! ]</a> •
+        <a href="https://www.youtube.com/@Hydro_hydraulik">[ YOUTUBE ]</a> •
+        <a href="https://www.roblox.com/users/3577079923/profile">[ ROBLOX ]</a> •
+        <a href="https://pl.pinterest.com/ArnoldfitzgeraldOFFICIAL/">[ PINTEREST</a>
+        <code>COMMS // 
       </p>
     </td>
     <td width="190" align="center" valign="middle">
