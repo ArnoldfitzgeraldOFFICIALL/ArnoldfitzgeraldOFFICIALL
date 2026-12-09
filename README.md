@@ -20,7 +20,7 @@
         <a href="https://www.youtube.com/@Hydro_hydraulik">[ YOUTUBE ]</a> •
         <a href="https://www.roblox.com/users/3577079923/profile">[ ROBLOX ]</a> •
         <a href="https://pl.pinterest.com/ArnoldfitzgeraldOFFICIAL/">[ PINTEREST</a>
-        <code>COMMS // 
+        <code>COMMS:https://discord.com/users/1389689735412318481
       </p>
     </td>
     <td width="190" align="center" valign="middle">
